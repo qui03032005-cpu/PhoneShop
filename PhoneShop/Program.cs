@@ -5,7 +5,7 @@ using System.Net;
 var builder = WebApplication.CreateBuilder(args);
 
 //add db to services
-builder.Services.AddDbContext<PhoneStoreDbContext>
+builder.Services.AddDbContext<PhoneShopDbContext>
     (o => o.UseSqlServer(builder.Configuration.GetConnectionString("PhoneStoreConnection")));
 // Add services to the container.
 builder.Services.AddControllersWithViews();
